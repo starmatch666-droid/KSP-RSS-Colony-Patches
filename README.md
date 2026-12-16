@@ -1,0 +1,41 @@
+# KSP RSS Colony Patches / RSS 殖民地补丁集
+
+## English
+
+30 optional ModuleManager patches for a KSP 1.12.5 Real Solar System installation. Install only the groups or individual files you need. Merge each selected GameData folder into KSP, preserving the ZZZ_ColonyCN_Patches path and filenames for patch order. The original mods and ModuleManager must be installed separately. Back up saves and designs before changing balance, resource or parachute configurations.
+
+| Pack | Files | Scope |
+| --- | ---: | --- |
+| [Localization](Localization/GameData/ZZZ_ColonyCN_Patches) | 14 | Simplified Chinese strings for MKS, USI-LS, Artemis, KRE, kOS, KAC and more |
+| [Balance](Balance/GameData/ZZZ_ColonyCN_Patches) | 6 | RSS/SMURFF tuning, engine Isp, SuperDraco, Orion service modules and crew supplies |
+| [Tanks](Tanks/GameData/ZZZ_ColonyCN_Patches) | 4 | B9 fuel options, US2 mass groups and electric cooling for eligible cryogenic tanks |
+| [Compatibility](Compatibility/GameData/ZZZ_ColonyCN_Patches) | 6 | Karibou wheels, rover contracts, US2 science, RealChute conversion, optional docking port hiding and EVA scrap protection |
+
+These are settings for a particular mod stack. Review each file's target selectors and dependencies before installing. The wheel patch credits [MKS PR 1573](https://github.com/UmbraSpaceIndustries/MKS/pull/1573). No upstream mod binaries are included.
+
+## 简体中文
+
+四组补丁可分别下载。只需翻译时装 Localization。将所需 GameData 合并到游戏目录，保留目录名和文件名。安装前备份存档及设计，在独立存档检查 ModuleManager 日志。按需选择具体文件。
+
+- Localization 含 MKS、USI-LS、猎户座、航天飞机、闹钟等汉化。MKS 插件内部的面板翻译另见下方工具。
+- Balance 改发动机比冲、服务舱散热及补给等数值。它会影响既有载具性能。
+- Tanks 针对 B9PartSwitch、CryoTanks、SMURFF 和相关扩展。部分配置依赖 Near Future Construction 与 Far Future Technologies。常规低温罐可改为直接耗电冷却。移除前先将设计和在飞载具恢复为原有罐型。
+- Compatibility 含车轮、合同、科学仪器和降落伞适配，也含隐藏部分对接口及关闭通用 EVA 拆解的可选设置。专用拆除工具仍然有效。
+
+## MKS UI translation tool / MKS 面板汉化工具
+
+Optional source tool for Windows, .NET 8 SDK and Mono.Cecil 0.11.4. Run from the extracted MKS-UI directory with your own unmodified DLLs. Only the two exact SHA-256 baselines in Build-Translation.ps1 are accepted. The script writes to temporary storage. It does not change GameData.
+
+    .\Build-Translation.ps1 -Game 'D:\Games\KSP' -CecilPath 'D:\Tools\Mono.Cecil.dll'
+
+此工具包单独解压，在 MKS-UI 目录运行上方命令。使用 .NET 8 SDK 和 Mono.Cecil 0.11.4。若版本不符请停止。脚本只生成文件。退出游戏，备份原件后，将输出 stage 中的 KolonyTools.dll 和 USITools.dll 分别复制到 GameData/UmbraSpaceIndustries/MKS 和 GameData/000_USITools。回退时恢复两份原件。
+
+## Downloads / 下载
+
+| ZIP | SHA-256 |
+| --- | --- |
+| [Localization](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.0/Localization-v1.0.0.zip) | `cd68305ad14dc720920b2583289bfe4fdda76257d9c9d1c6a9d0ba22c3c84659` |
+| [Balance](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.0/Balance-v1.0.0.zip) | `22fed5987a5e22f53f4ef3a5962ad672668b047254147294aaf9d14ae4973c83` |
+| [Tanks](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.0/Tanks-v1.0.0.zip) | `1b03653ac61504da6c7025a5bfc4f07e77c44e40fd8aa0f3ce773873169fe3b9` |
+| [Compatibility](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.0/Compatibility-v1.0.0.zip) | `88c4218c76ea2b4b713792dff2d9d1c1041556672994615937245a8ad18bcb68` |
+| [MKS-UI-Tool](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.0/MKS-UI-Tool-v1.0.0.zip) | `6d1b99794fe164c006b5aeff164f274c2c3a9ca0e51d9d5b65d781faffbd626f` |

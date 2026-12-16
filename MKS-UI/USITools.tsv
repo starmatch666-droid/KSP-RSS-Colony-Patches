@@ -1,0 +1,145 @@
+Lock Hinge	锁定铰链
+Unlock Hinge	解锁铰链
+Toggle Hinge Lock	切换铰链锁定
+Evacuating!	正在撤离！
+Attempting to evacuate...	正在尝试撤离……
+Evacuating 	正在撤离乘员 
+Problem evacuating crewmember...	乘员撤离遇到问题……
+Could not find any crew to move	找不到可转移的乘员
+Evacuate	撤离
+Inflate Lifeboat	给救生舱充气
+Deploy	展开
+Buoyancy	浮力
+Pump speed	泵速
+Current buoyancy	当前浮力
+Retract	收起
+Toggle	切换
+More Buoyancy	增大浮力
+Less Buoyancy	减小浮力
+Deployed: 	已展开：
+Inflate	充气
+Deflate	放气
+Disconnect	断开连接
+Inflate Airbags	给气囊充气
+Deflate Airbags	给气囊放气
+Kolonization	殖民地
+Swappable Converters	可切换配方的加工设备
+If enabled, a Kerbal must be on EVA to swap converter recipes.	要求乘员出舱后才能切换配方。
+EVA Required	需要舱外活动
+If enabled, a Kerbal with the Repair skill (engineers, mechanics) must be present to swap converter recipes.	要求有维修技能的乘员（工程师或机械师）在场才能切换配方。
+Repair Skill Required	需要维修技能
+Set to zero to disable converter swap costs.	设为零可免费切换配方。
+Cost Multiplier	费用倍率
+Reconfiguration from 	已将配置从「
+ to 	」切换为「
+ completed.	」。
+ Next 	 下一种
+ Prev. 	 上一种
+ Recipe	 配方
+Only Kerbals with repair skills (e.g. engineers, mechanics) can reconfigure modules!	只有具备维修技能的乘员（工程师或机械师）才能重新配置模块！
+A Kerbal with repair skills (e.g. engineer, mechanic) must be on board to reconfigure modules!	载具上必须有具备维修技能的乘员（工程师或机械师）才能重新配置模块！
+Missing resources to change module:	重新配置还缺少以下资源：
+Recipe: 	配方：
+B1: Install [None]	1 号舱：安装 [无]
+B1: Next Loadout	1 号舱：下一种配置
+B1:  Prev. Loadout	1 号舱：上一种配置
+<color=#99FF00>Inputs:</color>	<color=#99FF00>输入：</color>
+{0:F2}/sec	{0:F2}/秒
+<color=#99FF00>Outputs:</color>	<color=#99FF00>输出：</color>
+<color=#99FF00>Requirements:</color>	<color=#99FF00>需求：</color>
+Swap	切换
+{0:F2}/day	{0:F2}/天
+Boosts efficiency of converters benefiting from a 	提高以下类型加工设备的效率：
+\n\nBoost power: 	\n\n增效强度：
+Torch Throttle (%)	热切割功率（%）
+Resource Cost:\n\n	所需资源：\n\n
+Bay	配置
+Experience in advanced farming and crop diversity	擅长高级农业和多样化作物栽培
+Ballast	压载量
+Experience managing basic greenhouses	擅长管理基础温室
+Ability to function even when far from home in adverse conditions	远离家园时仍能在恶劣环境中工作
+A Kolonist that increases funds	提升殖民地的资金收益
+Experience sifting valuable resources out of planetary regolit	擅长从星球表层土壤中筛出有价值的资源
+Experience in managing logistics	擅长管理物流
+Disable Weight Transfer	关闭载荷分摊
+Enable Weight Transfer	启用载荷分摊
+Experience in keeping Kerbals healthy and happy	擅长照顾乘员的身心健康
+Increase 	提高
+Decrease 	降低
+Clamp	限制值
+Increase Clamp	提高限制值
+Decrease Clamp	降低限制值
+Ground tether released!	已解除地面固定！
+Ground tether attached!	已固定到地面！
+Must be landed for ground tether to operate!	必须着陆后才能固定到地面！
+A Kolonist that increases reputation	提升殖民地的声望收益
+A Kolonist that increases science	提升殖民地的科研收益
+Scavanges nearby warehouses or more distant piloted distribution hubs\n\nScavange Range: 	从附近的仓库或较远的有人配送中心调取物资\n\n调取范围：
+Not landed!	尚未着陆！
+ PDU	 个配电单元
+No PDUs in Range	附近没有配电单元
+Receives power from nearby Power Distribution Units (PDUs)\n\nRequired: landed/splashed down	从附近的配电单元接收电力\n\n要求：已着陆或溅落
+PowerCoupler	电力耦合器
+No Engineer!	缺少工程师！
+Distributes power to nearby PowerCouplers\n\nRange: 	为附近的电力耦合器供电\n\n供电范围：
+PDU Range	配电范围
+Distributes resouces to nearby vessels\n\nRange: 	向附近载具配送资源\n\n配送范围：
+m\nRequired: Pilot	 米\n要求：飞行员
+You disassemble the {0} into {1:0.00} units of {2}	将{0}拆解为 {1:0.00} 单位的{2}
+ part	部件
+ attached parts	相连部件
+ vessel	整艘载具
+{0:0} units of {1} were lost due to lack of recycle space	回收空间不足，损失了 {0:0} 单位的{1}
+Scrap	拆解
+Scrap part	拆解部件
+Scrap section	拆解相连部件
+Scrap vessel	拆解整艘载具
+Only Kerbals with repair skills (engineers, mechanics) can perform EVA Maintenance!	只有具备维修技能的乘员（工程师或机械师）才能进行舱外维护！
+You perform routine maintenance...	正在进行例行维护……
+Swapping Resources..	正在交换资源……
+Perform maintenance	执行维护
+You can only scrap parts without child parts	只能拆解没有子部件的部件
+Scrap Part	拆解部件
+Stores shareable resources	储存可共享的资源
+Planetary Warehouse	行星仓库
+Local Warehouse	本地仓库
+Reverse	反转
+Forward	正转
+Start	启动
+Stop	停止
+Speed	转速
+Torque	扭矩
+Forward Direction	正向
+Reverse Direction	反向
+Toggle Direction	切换方向
+Start Rotation	开始旋转
+Stop Rotation	停止旋转
+Toggle Rotation	切换旋转
+Disable Auto-Drop	关闭自动释放
+Enable Auto-Drop	启用自动释放
+Ground tether: 	地面固定：
+Off	关
+On	开
+Disable ground tether	解除地面固定
+Enable ground tether	启用地面固定
+Toggle ground tether	切换地面固定
+Ground Tether	地面固定
+Partially assembling module using: 	组装部分模块，消耗：
+Missing resources to assemble module: 	组装模块还缺少以下资源：
+Assembling module using: 	组装模块，消耗：
+Unable to deflate {0} as it still contains crew members.	{0} 内仍有乘员，无法放气。
+Deployed	已展开
+Deploy Module	展开模块
+Retract Module	收起模块
+Toggle Module	切换模块展开状态
+Drop Anchor	抛锚
+Raise Anchor	起锚
+Previous Fuel	上一种燃料
+Next Fuel	下一种燃料
+Automated Maintenance performed on 	已自动维护：
+Performs daily maintenance on parts in nearby vessels\n\nRange: 	每天维护附近载具上的部件\n\n维护范围：
+m\nRequired: Engineer	 米\n要求：工程师
+Difficulty	难度
+If enabled, machinery will be consumed as part of a converter's processing.	开启后，加工设备运转时会消耗机械。
+Consume Machinery (MKS)	消耗机械（MKS）
+Drag to resize the window.	拖动调整窗口大小。

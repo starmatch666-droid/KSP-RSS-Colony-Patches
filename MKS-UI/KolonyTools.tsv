@@ -1,0 +1,155 @@
+Kolony Inventory only available on active vessels.	请先切换到活动载具，再查看殖民地库存。
+<color=#FFFFFF>Resource</color>	<color=#FFFFFF>资源</color>
+<color=#FFFFFF>Inventory</color>	<color=#FFFFFF>库存</color>
+<color=#FFFFFF>Rate</color>	<color=#FFFFFF>变化率</color>
+<color=#FFFFFF>Supply</color>	<color=#FFFFFF>可用时间</color>
+{0:0.0000}/day	{0:0.0000}/天
+{0:0.0000}/hr	{0:0.0000}/时
+{0:0.0000}/min	{0:0.0000}/分
+{0:0.0000}/sec	{0:0.0000}/秒
+Local transfers are only available in flight.	仅可在飞行场景中进行本地转运。
+No other vessels, or no crew present	附近没有其他载具，或没有乘员。
+No transferrable resources present.	没有可转运的资源。
+Kolonization	殖民地
+Astronaut Complex	宇航员中心
+If enabled, allows the customization of new Kerbonauts.	允许自定义新招募的宇航员。
+Customized Kerbonauts	自定义宇航员
+If enabled, allows the hiring of MKS specific Kerbonauts.	允许招募 MKS 专属职业的乘员。
+Enable Kolonist Hiring	允许招募殖民地人员
+If enabled, allows MKS specific Kerbonauts to be included in rescue contracts.	救援合同中可出现 MKS 专属职业的乘员。
+Enable Kolonist Rescues	允许救援殖民地人员
+If enabled, rescued Kerbals have a chance of having one or more stars.	获救的乘员有机会自带一星或更高的等级。
+Veteran Rescue Kerbals	救援有经验的乘员
+If enabled, overrides the stock Kerbonaut cost calculations with a new base cost for pilots, engineers, and scientists.	为飞行员、工程师和科学家另设基础招募费。
+Alternate Core Kerbonaut Costs	自定义基础职业招募费
+Base cost for Engineers, Pilots, and Scientitst	工程师、飞行员和科学家的基础招募费用。
+Core Kerbonaut Cost	基础职业招募费
+If enabled, overrides the stock Kerbonaut cost calculations with a new base cost for Kolonists.	为殖民地各职业另设基础招募费。
+Alternate Kolonist Costs	自定义殖民地人员招募费
+Base cost for secondary professions	殖民地各职业的基础招募费用。
+Kolonist Cost	殖民地人员招募费
+If enabled, puts a hard cap on the cost of a new hire	为每名新乘员的招募费设置上限。
+Enable Hiring Cost Cap	限制招募费
+The maximum cost of any hire	招募一名乘员的最高费用。
+Max Hire Cost	招募费上限
+Added {0:n2} Science	获得 {0:n2} 科研点
+Added {0:n2} Funds	获得 {0:n2} 资金
+Added {0:n2} Reputation	获得 {0:n2} 声望
+Check Kolony Rewards	领取殖民地奖励
+Must deploy first!	请先展开！
+Must perform scan at an altitude between {0:0}km and {1:0}km.	扫描高度必须在 {0:0} 至 {1:0} 千米之间。
+There are no resource lodes available on 	以下天体没有可用矿脉：
+Too many resource lodes active - Harvest some first!	已探明的矿脉过多，请先开采一些！
+A new resource lode has been discovered and added to your map!	发现新矿脉，已在地图上标出！
+Scan for resource lodes	扫描矿脉
+Pending Transfers	在途运输
+None	无
+ Origin	 出发地
+Destination	目的地
+Cost	费用
+Mass	质量
+Arrival Time	到达时间
+(Missing)	（已丢失）
+Expired Transfers	过期运输
+Status	状态
+Clear All	全部清除
+New Transfer	新建运输
+Origin	出发地
+This is the only vessel in the current sphere of influence that can participate in Orbital Logisitcs.	当前引力作用范围内，只有这艘载具支持轨道物流。
+ Resource	 资源
+Available	可用量
+Resource:	资源：
+Origin:	出发地：
+Destination:	目的地：
+Transfer Amount	转运量
+Fill	装满
+Add to Transfer	加入清单
+This transfer exceeds the available payload capacity. Remove some items or increase payload capacity.	已超出载荷上限。请移除部分货物或提高运力。
+Quantity	数量
+Total Mass:	总质量：
+Total Cost:	总费用：
+Transit Time:	运输用时：
+Start Transfer	开始运输
+Cancel	取消
+jettisoned {0} units of {1}	已抛弃 {0} 单位的{1}
+Kolony Statistics	殖民统计
+Local Logistics	本地物流
+Planetary Logistics	行星物流
+Kolony Inventory	殖民地库存
+Orbital Logistics	轨道物流
+Kolonization Dashboard	殖民地总览
+Body Name	天体
+Geology	地质学
+Botany	植物学
+Contributes to bonuses research	可提升研究加成
+Benefits from bonuses:	享受以下加成：
+  Geology Research	  地质研究
+  Kolonization Research	  殖民研究
+  Botany Research	  植物研究
+Benefits from Efficiency Parts:	受以下增效部件影响：
+  {0} (consumption {1})	  {0}（消耗 {1}）
+Governor	负载调节
+Expired Tranfers	过期运输
+Close	关闭
+Provides orbital logistics for transferring resources between vessels on the ground and in orbit.	支持在地面载具与轨道载具之间转运资源。
+Available T-Credits	可用运输点数
+This transfer has already been launched.	这批货物已经发出。
+Resumed!	已恢复运输！
+Launched!	已发出！
+Insufficient funds!	资金不足！
+The origin or destination vessel no longer exists.	出发或接收载具已不存在。
+The origin and destination vessels are no longer in the same sphere of influence.	两艘载具已不在同一天体的引力作用范围内。
+The origin or destination vessel is no longer in an allowed situation for logistics transfers.	其中一艘载具当前的状态不支持物流运输。
+The target logistics module could not be found on the destination vessel.	接收载具上找不到指定的物流模块。
+The destination vessel did not have enough available storage for the delivery.	接收载具没有足够的空间存放这批货物。
+Transfer Details	运输详情
+From:	出发地：
+To:	目的地：
+Arrival Time:	到达时间：
+Expired	已过期
+Status:	状态：
+Reason:	原因：
+Resource Quantities	资源数量
+Transport Costs	运输费用
+Abort	中止
+Resume	恢复
+Remove	移除
+{0} trained to level {1} {2}	{0} 已完成训练，达到 {1} 级（{2}）
+Conduct Training	开始训练
+Male	男
+Female	女
+Random	随机
+When this option is selected the kerbal might be male or female	随机选择男性或女性乘员。
+Autopilot, VesselControl, RepBoost, Logistics, Explorer	自动驾驶、载具控制、声望加成、物流、探索
+Science, Experiment, Botany, Agronomy, Medical, ScienceBoost	科研、实验、植物学、农学、医疗、科研加成
+Repair, Converter, Drill, Geology, FundsBoost	维修、加工、钻探、地质学、资金加成
+RepBoost, FundsBoost, ScienceBoost	声望、资金及科研加成
+Drill, FundsBoost	钻探、资金加成
+Converter, FundsBoost	加工、资金加成
+Repair, FundsBoost	维修、资金加成
+Biology, ScienceBoost	生物学、科研加成
+Geology, FundsBoost	地质学、资金加成
+Agronomy, ScienceBoost, RepBoost	农学、科研及声望加成
+Medical, ScienceBoost, RepBoost	医疗、科研及声望加成
+Logistics, RepBoost	物流、声望加成
+Explorer	探索
+Hire Applicant	招募
+Roster is Full!	名册已满！
+Not Enough Funds!	资金不足！
+Recruit new Kerbalnaut	招募新宇航员
+Bulk hire Option: You can not hire any more kerbals at this time!	已达到招募人数上限。
+Bulk hire Selector: 	批量招募人数：
+Courage:  	勇气：  
+Stupidity:  	愚蠢：  
+Is this Kerbal Fearless?	这名乘员是否无所畏惧？
+Fearless	无畏
+Select Your Level:	选择等级
+Level 5 - Mandatory for Career with no EXP enabled.	生涯模式关闭经验时，等级固定为 5 级。
+Level 5 - Mandatory for Sandbox or Science Mode.	沙盒和科研模式下，等级固定为 5 级。
+Cost: 	费用：
+Insufficient Funds - Cost: 	资金不足，所需费用：
+Level 0	0 级
+Level 1	1 级
+Level 2	2 级
+Recruited at level 	招募时等级为 
+ on	 级，地点为
