@@ -2,11 +2,11 @@
 
 ## English
 
-30 optional ModuleManager patches for a KSP 1.12.5 Real Solar System installation. Install only the groups or individual files you need. Merge each selected GameData folder into KSP, preserving the ZZZ_ColonyCN_Patches path and filenames for patch order. The original mods and ModuleManager must be installed separately. Back up saves and designs before changing balance, resource or parachute configurations.
+31 optional ModuleManager patches for a KSP 1.12.5 Real Solar System installation. Install only the groups or individual files you need. Merge each selected GameData folder into KSP, preserving the ZZZ_ColonyCN_Patches path and filenames for patch order. The original mods and ModuleManager must be installed separately. Back up saves and designs before changing balance, resource or parachute configurations.
 
 | Pack | Files | Scope |
 | --- | ---: | --- |
-| [Localization](Localization/GameData/ZZZ_ColonyCN_Patches) | 14 | Simplified Chinese strings for MKS, USI-LS, Artemis, KRE, kOS, KAC and more |
+| [Localization](Localization/GameData/ZZZ_ColonyCN_Patches) | 15 | Simplified Chinese strings for MKS, USI-LS, Artemis, KRE, kOS, KAC and more |
 | [Balance](Balance/GameData/ZZZ_ColonyCN_Patches) | 6 | RSS/SMURFF tuning, engine Isp, SuperDraco, Orion service modules and crew supplies |
 | [Tanks](Tanks/GameData/ZZZ_ColonyCN_Patches) | 4 | B9 fuel options, US2 mass groups and electric cooling for eligible cryogenic tanks |
 | [Compatibility](Compatibility/GameData/ZZZ_ColonyCN_Patches) | 6 | Karibou wheels, rover contracts, US2 science, RealChute conversion, optional docking port hiding and EVA scrap protection |
@@ -30,11 +30,17 @@ Optional source tool for Windows, .NET 8 SDK and Mono.Cecil 0.11.4. Run from the
 
 此工具包单独解压，在 MKS-UI 目录运行上方命令。使用 .NET 8 SDK 和 Mono.Cecil 0.11.4。若版本不符请停止。脚本只生成文件。退出游戏，备份原件后，将输出 stage 中的 KolonyTools.dll 和 USITools.dll 分别复制到 GameData/UmbraSpaceIndustries/MKS 和 GameData/000_USITools。回退时恢复两份原件。
 
+## Localization v1.0.1 / 汉化更新
+
+Clarifies the default Chinese CRP display names for Supplies and Mulch. Resource IDs and gameplay values are unchanged.
+
+将 Supplies 的「资源」改为「生活补给」，Mulch 的「护根」改为「有机废料」。仅匹配原中文显示名，保留其他语言和自定义名称。
+
 ## Downloads / 下载
 
 | ZIP | SHA-256 |
 | --- | --- |
-| [Localization](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.0/Localization-v1.0.0.zip) | `cd68305ad14dc720920b2583289bfe4fdda76257d9c9d1c6a9d0ba22c3c84659` |
+| [Localization](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.1/Localization-v1.0.1.zip) | `d116025b7a19f8e97199cb168e54c0764ddc66789ed4f610800da4d8367b2a9c` |
 | [Balance](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.0/Balance-v1.0.0.zip) | `22fed5987a5e22f53f4ef3a5962ad672668b047254147294aaf9d14ae4973c83` |
 | [Tanks](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.0/Tanks-v1.0.0.zip) | `1b03653ac61504da6c7025a5bfc4f07e77c44e40fd8aa0f3ce773873169fe3b9` |
 | [Compatibility](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.0/Compatibility-v1.0.0.zip) | `88c4218c76ea2b4b713792dff2d9d1c1041556672994615937245a8ad18bcb68` |
