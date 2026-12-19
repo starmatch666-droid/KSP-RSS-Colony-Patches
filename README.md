@@ -1,15 +1,16 @@
 # KSP RSS Colony Patches / RSS 殖民地补丁集
 
+Main branch additions / 主分支新增：Balance 电推 6× thrust, 2× Isp (flight test pending). Compatibility/GameData/JebJebGo/KaribouSearch.cfg enables Karibou editor search. Earlier ZIPs omit these files.
 ## English
 
-32 optional ModuleManager patches for a KSP 1.12.5 Real Solar System installation. Install only the groups or individual files you need. Merge each selected GameData folder into KSP, preserving the ZZZ_ColonyCN_Patches path and filenames for patch order. The original mods and ModuleManager must be installed separately. Back up saves and designs before changing balance, resource or parachute configurations.
+34 optional ModuleManager patches for a KSP 1.12.5 Real Solar System installation. Install only the groups or individual files you need. Merge each selected GameData folder into KSP, preserving the ZZZ_ColonyCN_Patches path and filenames for patch order. The original mods and ModuleManager must be installed separately. Back up saves and designs before changing balance, resource or parachute configurations.
 
 | Pack | Files | Scope |
 | --- | ---: | --- |
 | [Localization](Localization/GameData/ZZZ_ColonyCN_Patches) | 15 | Simplified Chinese strings for MKS, USI-LS, Artemis, KRE, kOS, KAC and more |
-| [Balance](Balance/GameData/ZZZ_ColonyCN_Patches) | 6 | RSS/SMURFF tuning, engine Isp, SuperDraco, Orion service modules and crew supplies |
+| [Balance](Balance/GameData/ZZZ_ColonyCN_Patches) | 7 | RSS/SMURFF tuning, engine Isp, SuperDraco, Orion service modules and crew supplies |
 | [Tanks](Tanks/GameData/ZZZ_ColonyCN_Patches) | 4 | B9 fuel options, US2 mass groups and electric cooling for eligible cryogenic tanks |
-| [Compatibility](Compatibility/GameData/ZZZ_ColonyCN_Patches) | 7 | Karibou wheels and ground tether, rover contracts, US2 science, RealChute conversion, optional docking port hiding and EVA scrap protection |
+| [Compatibility](Compatibility/GameData) | 8 | Karibou wheels and ground tether, rover contracts, US2 science, RealChute conversion, optional docking port hiding and EVA scrap protection |
 
 These are settings for a particular mod stack. Review each file's target selectors and dependencies before installing. The wheel patch credits [MKS PR 1573](https://github.com/UmbraSpaceIndustries/MKS/pull/1573). No upstream mod binaries are included.
 
@@ -51,3 +52,4 @@ The optional ZZZZZZ_Karibou_WheelBay_Tether.cfg adds the USITools ground tether 
 | [Tanks](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.0/Tanks-v1.0.0.zip) | `1b03653ac61504da6c7025a5bfc4f07e77c44e40fd8aa0f3ce773873169fe3b9` |
 | [Compatibility](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.3/Compatibility-v1.0.3.zip) | `a52d7c27536d34e2ccaea57fdc72ebc514a0409c786ce9fe2c9525530d82d838` |
 | [MKS-UI-Tool](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.2/MKS-UI-Tool-v1.0.2.zip) | `2dab904b41303f7f801cd127574f9d74a8ff03c07eff79c8b5e4871d15ca674d` |
+
