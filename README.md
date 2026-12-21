@@ -53,3 +53,10 @@ The optional ZZZZZZ_Karibou_WheelBay_Tether.cfg adds the USITools ground tether 
 | [Compatibility](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.3/Compatibility-v1.0.3.zip) | `a52d7c27536d34e2ccaea57fdc72ebc514a0409c786ce9fe2c9525530d82d838` |
 | [MKS-UI-Tool](https://github.com/starmatch666-droid/KSP-RSS-Colony-Patches/releases/download/v1.0.2/MKS-UI-Tool-v1.0.2.zip) | `2dab904b41303f7f801cd127574f9d74a8ff03c07eff79c8b5e4871d15ca674d` |
 
+## License / 许可
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
+
+Only original code, configuration and documentation by starmatch666-droid are covered. Third-party material, including upstream text, assets and dependencies, remains subject to its original terms. Localization/ and Compatibility/GameData/ZZZ_ColonyCN_Patches/Karibou_Wheel_Fix.cfg (MKS PR #1573) are excluded.
+
+仅适用于本项目作者的原创代码、配置和文档。第三方内容沿用原许可。汉化目录和引用 MKS PR #1573 的车轮补丁不在本授权范围内。
